@@ -99,8 +99,7 @@
   }
 
   function showFailure() {
-    status.innerHTML = 'The message was not sent. Your text is still in the form. Try again, or write to '
-      + '<a href="mailto:dpxlabs@diphyx.com">dpxlabs@diphyx.com</a>.';
+    status.innerHTML = 'The message was not sent. Your text is still in the form. Try again in a moment.';
   }
 
   // "Write another message": back to an empty form.
